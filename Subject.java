@@ -1,24 +1,5 @@
 package testing;
 
-// public class Subject{
-//     final double PRICE = 9.9;
-
-//     private datatype value;
-
-//     private static final double price = 9.0; 
-//     public static final double getPrice (){ return price; }
-
-//     final datatype CONSTANTSNAME = value;
-    
-//     String name = "Marvel";
-//     int totalHour;
-//     public static void main(String[] args) {
-//         Subject s = new Subject();
-//         System.out.println(s.name);
-        
-//     }
-// }
-
 /**
  * Lab 06 - Coding Standards
  * AIECS Year 2 Program
