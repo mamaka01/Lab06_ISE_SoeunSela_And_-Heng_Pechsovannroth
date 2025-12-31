@@ -7,7 +7,7 @@ package testing;
  * Class: Session
  * Description: Represents a study session in a day.
  * 
- * @author [Soeun Sela]
+ * @author [Soeun Sela] & [Heng Pechsovannroth]
  * @version 1.0
  * @since 2025-12-30
  */
